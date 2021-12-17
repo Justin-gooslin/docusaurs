@@ -1,9 +1,6 @@
-src
 copyUntypedFiles.js
+.tsbuildinfo
+tsconfig*
+__tests__
 
-# production
-/build
-
-# generated files
-.docusaurus
-.cache-loader
+src
