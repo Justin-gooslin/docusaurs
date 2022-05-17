@@ -1,13 +1,13 @@
 {
   "extends": "../../tsconfig.json",
   "compilerOptions": {
+    "composite": true,
     "incremental": true,
-    "lib": ["DOM", "ES2019"],
+    "tsBuildInfoFile": "./lib/.tsbuildinfo-client",
     "module": "esnext",
-    "tsBuildInfoFile": "./lib/client/.tsbuildinfo",
-    "rootDir": "src/client",
-    "outDir": "lib/client",
-    "jsx": "react-native"
+    "target": "esnext",
+    "rootDir": "src",
+    "outDir": "lib"
   },
-  "include": ["src/client", "src/deps.d.ts"]
+  "include": ["src/client", "src/*.d.ts"]
 }
